@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>W3school.com</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #94cc9d;
+      padding: 10px 30px;
+      height: 55px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo img {
+      width: 50px;
+      margin-right: 10px;
+    }
+
+    header h3 {
+      color: white;
+      font-size: 22px;
+    }
+
+    header nav ul {
+      display: flex;
+      list-style-type: none;
+      background-color: #0c110d;
+      padding: 10px 20px;
+    }
+
+    header nav li {
+      margin: 0 15px;
+    }
+
+    header nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    header nav a:hover {
+      color: #0c739c;
+    }
+
+    .search-bar {
+      display: flex;
+      align-items: center;
+    }
+
+    .search-bar input {
+      padding: 5px;
+      border-radius: 4px;
+      border: none;
+    }
+
+    .search-bar button {
+      margin-left: 5px;
+      padding: 6px 10px;
+      border: none;
+      background-color: black;
+      color: white;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .search-bar button:hover {
+      background-color: #333;
+    }
+
+    div#icon i {
+      color: rgb(0, 1, 6);
+      margin-left: 15px;
+      cursor: pointer;
+    }
+
+    .topnav {
+      background-color: black;
+      padding: 10px 0;
+    }
+
+    .topnav ul {
+      list-style-type: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .topnav li {
+      margin: 0 20px;
+    }
+
+    .topnav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .topnav a:hover {
+      color: #2eed04;
+    }
+
+    section {
+      display: flex;
+      flex: 1;
+      min-height: 0;
+    }
+
+    /* --- YEH SIRF CHANGE HAI --- */
+    div#left {
+      width: 20%;
+      background-color: #437b75;
+      color: white;
+      padding: 20px;
+      height: 900px;
+      overflow:scroll;
+    }
+
+    #left h2 {
+      text-align: center;
+      margin-top: 15px;
+      margin-bottom: 10px;
+      color: #fff;
+      border-bottom: 2px solid #fff;
+      padding-bottom: 5px;
+    }
+
+    #left ul {
+      list-style-type: none;
+      margin-top: 10px;
+    }
+
+    #left li {
+      margin: 5px 0;
+      padding: 5px;
+    }
+
+    #left a {
+      color: #fff;
+      text-decoration: none;
+    }
+
+    #left a:hover {
+      color: #ffe680;
+      text-decoration: underline;
+    }
+
+    #right {
+      width: 80%;
+      background-color: #d3d3d3;
+      padding: 20px;
+    }
+
+    #right img {
+      display: block;
+      margin: 0 auto;
+    }
+
+    main {
+      padding: 25px 40px;
+      line-height: 1.6;
+    }
+
+    h2 {
+      color: #0078D7;
+      border-bottom: 2px solid #0078D7;
+      padding-bottom: 5px;
+    }
+
+    pre {
+      background-color: #eee;
+      padding: 10px;
+      border-radius: 5px;
+      overflow-x: auto;
+      height: fit-content;
+    }
+
+    footer {
+      text-align: center;
+      background: #0c110d;
+      color: white;
+      padding: 20px 0;
+      margin-top: auto;
+      height: 300px;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="img/logoipsum-374.svg" alt="Logo">
+      <h3>W3Schools.com</h3>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="#">Tutorial</a></li>
+        <li><a href="#">Reference</a></li>
+        <li><a href="#">Exercise</a></li>
+        <li><a href="#">Certificates</a></li>
+      </ul>
+    </nav>
+
+    <div class="search-bar">
+      <input type="text" placeholder="Search..">
+      <button>Search</button>
+    </div>
+
+    <div id="icon">
+      <i class="fa-brands fa-facebook"></i>
+      <i class="fa-brands fa-twitter"></i>
+      <i class="fa-brands fa-instagram"></i>
+    </div>
+  </header>
+
+  <nav class="topnav">
+    <ul>
+      <li><a href="#">HTML</a></li>
+      <li><a href="#">CSS</a></li>
+      <li><a href="#">JAVASCRIPT</a></li>
+      <li><a href="#">JAVA</a></li>
+      <li><a href="#">PYTHON</a></li>
+      <li><a href="#">SQL</a></li>
+      <li><a href="#">C++</a></li>
+      <li><a href="#">REACT</a></li>
+      <li><a href="#">PHP</a></li>
+      <li><a href="#">W3.CSS</a></li>
+      <li><a href="#">BOOTSTRAP</a></li>
+      <li><a href="#">XML</a></li>
+    </ul>
+  </nav>
+
+  <section>
+    <div id="left">
+      <h2>HTML Tutorial</h2><br>
+      <ul>
+        <li><a href="#">HTML HOME</a></li>
+        <li><a href="#">HTML Introduction</a></li>
+        <li><a href="#">HTML Editors</a></li>
+        <li><a href="#">HTML Basic</a></li>
+        <li><a href="#">HTML Elements</a></li>
+        <li><a href="#">HTML Attributes</a></li>
+        <li><a href="#">HTML Headings</a></li>
+        <li><a href="#">HTML Paragraphs</a></li>
+        <li><a href="#">HTML Styles</a></li>
+        <li><a href="#">HTML Formatting</a></li>
+        <li><a href="#">HTML Quotations</a></li>
+        <li><a href="#">HTML Comments</a></li>
+        <li><a href="#">HTML Colors</a></li>
+        <li><a href="#">HTML CSS</a></li>
+        <li><a href="#">HTML Links</a></li>
+        <li><a href="#">HTML Images</a></li>
+        <li><a href="#">HTML Tables</a></li>
+        <li><a href="#">HTML Lists</a></li>
+        <li><a href="#">HTML Forms</a></li>
+        <li><a href="#">HTML Iframes</a></li>
+        <li><a href="#">HTML Blocks</a></li>
+        <li><a href="#">HTML Layout</a></li>
+        <li><a href="#">HTML Responsive</a></li>
+        <li><a href="#">HTML Semantics</a></li>
+      </ul>
+    </div>
+
+    <div id="right">
+      <img src="https://tpc.googlesyndication.com/simgad/17351542592368727953" border="0" width="440" height="80" alt="Ad Banner">
+      <br>
+
+      <h1>5 Most Important HTML Basics</h1>
+      <p>Learn the foundation of HTML quickly!</p>
+
+      <main>
+        <h2>1. HTML Structure</h2>
+        <p>HTML documents have a defined structure with elements like &lt;html&gt;, &lt;head&gt;, and &lt;body&gt;.</p>
+
+        <h2>2. Common Tags</h2>
+        <p>Familiarize yourself with common tags such as &lt;h1&gt; to &lt;h6&gt; for headings, &lt;p&gt; for paragraphs, and &lt;a&gt; for links.</p>
+
+        <h2>3. Attributes</h2>
+        <p>Attributes provide additional information about elements. For example, the href attribute in the &lt;a&gt; tag specifies the link's destination.</p>
+
+        <h2>4. Nesting Elements</h2>
+        <p>HTML elements can be nested within each other to create complex structures. Ensure proper opening and closing of tags.</p>
+
+        <h2>5. Comments</h2>
+        <p>Use comments (&lt;!-- Comment --&gt;) to leave notes in your code without affecting the rendered output.</p>
+      </main>
+      <img src="https://tpc.googlesyndication.com/simgad/14251846917451109491" border="0" width="336" height="280" alt="" class="img_ad">
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 HTML Basics | Created by Daman Ali Shah</p>
+    <img src="img/fb85b10d0d90b66f777c6d9a477df8d0.png" alt="construction image" height="250px"width="250px">
+  </footer>
+
+</body>
+</html>
